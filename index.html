@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>박성희 | Unity Client Programmer</title>
-<meta name="description" content="끝까지 완성하는 개발자 박성희 — 로그타워(STOVE)와 ZooJack(itch.io)을 출시한 Unity 클라이언트 프로그래머 포트폴리오">
+<meta name="description" content="끝까지 완성하는 개발자 박성희 — 로그타워(STOVE)와 ZooJack(itch.io)을 출시하고 3D 개인 프로젝트 Last-Castle을 완성한 Unity 클라이언트 프로그래머 포트폴리오">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -85,7 +85,7 @@
         <div class="cut-in">
           <p class="kicker">PROJECT 01 · 액션 로그라이크</p>
           <h2 class="cut-title" id="rt-title">로그타워 <span lang="en">Rogue Tower</span></h2>
-          <p class="cut-lead">절차적으로 생성되는 던전에서 스킬과 장비를 조합해 보스까지 살아남는 로그라이크 액션</p>
+          <p class="cut-lead">층마다 무작위로 바뀌는 던전에서 스킬과 장비를 조합해 보스까지 살아남는 로그라이크 액션</p>
           <dl class="info">
             <div><dt>장르</dt><dd>액션 로그라이크 (액션 · 전략)</dd></div>
             <div><dt>엔진·언어</dt><dd>Unity 6 / C#</dd></div>
@@ -115,7 +115,7 @@
           <p class="kicker">핵심 수치 <small>Unity Profiler 실측 · 최대 스택 나선 탄막 패턴 기준</small></p>
           <ul class="stats">
             <li><b>166<small>개</small></b><span>동시 활성 탄막 — 실측 피크</span></li>
-            <li><b>2.9<small>ms →</small> 4.7<small>ms</small></b><span>GPU 프레임 타임 · 평상시 → 최대 부하 (+62%)</span></li>
+            <li><b>4.7<small>ms</small></b><span>최대 부하 GPU 프레임 타임 · 평상시 2.9ms, 60fps 기준 16.6ms의 약 28%</span></li>
             <li><b>40<small> →</small> 228</b><span>오브젝트 풀 크기 · 사전 생성 후 동적 확장 (Instantiate 188회)</span></li>
           </ul>
           </div>
@@ -178,8 +178,68 @@
           <p class="kicker">핵심 수치</p>
           <ul class="stats">
             <li><b>3<small>인</small></b><span>Photon으로 같은 게임 상태를 공유하는 심리전</span></li>
-            <li><b>1<small> →</small> 4</b><span>GameDirector의 화면 표시 코드를 4개 클래스로 분리 (Presenter 1 · View 3)</span></li>
-            <!-- TODO: 성능·플레이 관련 실측 수치(예: 동기화 지연, 플레이 수)가 있으면 여기에 추가 -->
+            <li><b>1<small> →</small> 4</b><span>GameDirector의 화면 표시 코드를 4개 클래스로 분리 (Presenter 1 · View 3)</span></li>          </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECT 03 · 3D 개인 프로젝트: ROGUETOWER와 같은 구조 (큰 컷은 영상 대신 스크린샷) ===== -->
+<section class="page" data-scene="army3d" data-title="LAST-CASTLE" data-group="army3d" data-detail="army3d-detail" aria-labelledby="p3d-title">
+  <div class="page-in">
+    <div class="cuts cuts-project">
+      <figure class="cut cut-bl cut-big">
+        <div class="cut-in cut-media">
+          <div class="media-zoom">
+            <img class="media-poster" src="assets/project3d_battle.jpg" alt="Last-Castle 실제 전투 화면: 지휘관과 병력이 몬스터와 싸우는 장면" loading="lazy">
+            <video autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+              <source src="assets/lc_play.webm" type="video/webm">
+              <source src="assets/lc_play.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption class="media-cap">실제 플레이 화면</figcaption>
+          <span class="view-hint" aria-hidden="true"><span class="view-hint-icon">+</span><span><span class="hint-click">클릭해서</span><span class="hint-tap">탭해서</span> 자세히 보기</span></span>
+        </div>
+      </figure>
+
+      <div class="cut cut-tr">
+        <div class="cut-in">
+          <p class="kicker">PROJECT 03 · 3D 개인 프로젝트</p>
+          <h2 class="cut-title" id="p3d-title">Last-Castle</h2>
+          <p class="cut-lead">병사를 키우고 편성해 지휘관과 함께 몰려오는 적을 버티는 3D 뱀서라이크</p>
+          <dl class="info">
+            <div><dt>장르</dt><dd>3D 뱀서라이크 · 부대 편성 · 육성</dd></div>
+            <div><dt>엔진·언어</dt><dd>Unity 6 (URP) / C#</dd></div>
+            <div><dt>팀 구성</dt><dd>1인 개발 (기획 · 프로그래밍)</dd></div>
+            <div><dt>개발 기간</dt><dd>2026.09 ~ 2026.11</dd></div>
+            <div><dt>공개</dt><dd>YouTube 플레이 영상</dd></div>
+          </dl>
+          <div class="cut-actions">
+            <button class="btn btn-primary btn-detail" type="button" data-open-detail>프로젝트 자세히 보기 →</button>
+            <a class="btn" href="https://www.youtube.com/watch?v=7hMayWKB5HQ" target="_blank" rel="noopener noreferrer">플레이 영상 ↗</a>
+            <a class="btn" href="https://github.com/parkseonghee/3D-Single-Project" target="_blank" rel="noopener noreferrer">GitHub 코드 ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cut cut-br cut-strip">
+        <div class="cut-in strip-in">
+          <div class="duty">
+          <p class="kicker">담당</p>
+          <p class="role">기획 · 전투 · 스킬 · UI · 최적화</p>
+          <div class="contrib" role="img" aria-label="내 참여도: 기획 100%, 개발 100%">
+            <p><span>기획</span><span class="contrib-bar"><span style="width:100%"></span></span><span>100%</span></p>
+            <p><span>개발</span><span class="contrib-bar"><span style="width:100%"></span></span><span>100%</span></p>
+          </div>
+          </div>
+          <div class="figures">
+          <p class="kicker">핵심 수치 <small>에디터 실측 · 몬스터 약 200마리 기준</small></p>
+          <ul class="stats">
+            <li><b>24<small>개</small></b><span>5개 병종에 구현한 스킬과 이펙트</span></li>
+            <li><b>206<small> →</small> 6</b><span>화면에 그리는 몬스터 체력바 수 · 다친 몬스터만 표시</span></li>
+            <li><b>144<small>회 →</small> 74<small>개</small></b><span>10초 동안 피격 144회에 새로 만든 이펙트 수 · 나머지는 재사용</span></li>
           </ul>
           </div>
         </div>
@@ -195,8 +255,8 @@
       <header class="scene-head">
         <p class="kicker">ABOUT · 안녕하세요, Unity 클라이언트 프로그래머</p>
         <h2 class="cut-title" id="about-title">이런 걸 잘해요</h2>
-        <p class="cut-lead">로그라이크 <b>로그타워</b>와 멀티플레이 카드 게임 <b>ZooJack</b>을 팀으로 개발해 STOVE와 itch.io에 출시했습니다. 콘텐츠가 계속 쌓이는 게임을 데이터 분리 구조와 최적화로 안정적으로 확장하는 일에 관심이 있습니다.</p>
-        <p class="scene-sub">출시까지 완성한 두 프로젝트에서 직접 구현하고 검증한 역량입니다.</p>
+        <p class="cut-lead">로그라이크 <b>로그타워</b>와 멀티플레이 카드 게임 <b>ZooJack</b>을 팀으로 개발해 STOVE와 itch.io에 출시했고, 3D 뱀서라이크 <b>Last-Castle</b>은 혼자 완성했습니다. 콘텐츠가 계속 쌓이는 게임을 데이터 분리 구조와 최적화로 안정적으로 확장하는 일에 관심이 있습니다.</p>
+        <p class="scene-sub">완성한 세 프로젝트에서 직접 해 본 일입니다.</p>
       </header>
 
       <article class="cut cut-tl strength">
@@ -210,7 +270,7 @@
         <div class="cut-in">
           <span class="strength-icon" aria-hidden="true">💬</span>
           <h3>협업 · 소통</h3>
-          <p>회의 기록 채널과 레퍼런스 이미지로 팀의 작업 방향을 하나로 정리</p>
+          <p>디스코드에서 밤 8시 정기 회의로 진행 상황과 문제를 공유하고, 레퍼런스 이미지로 다음 주 계획을 정함. ZooJack에서 정보 바 위치로 의견이 갈렸을 때는 두 배치를 모두 테스트해 보고 더 보기 편한 쪽으로 결정</p>
         </div>
       </article>
       <article class="cut cut-bl strength">
@@ -274,28 +334,28 @@
         <div class="cut-in">
           <p class="timeline-when">고등학교 시절</p>
           <h3>전공으로의 첫 발</h3>
-          <p>방과 후 타 학교에서 열리는 교육 프로그램에 자발적으로 참여해 한 학기 동안 아두이노와 C 코딩을 배웠습니다. 새로운 분야에 먼저 뛰어든 이 경험은, 낯선 기술도 일단 부딪혀 익히는 지금의 학습 태도로 이어졌습니다.</p>
+          <p>방과 후 타 학교에서 열리는 교육 프로그램에 자발적으로 참여해 한 학기 동안 아두이노와 C 코딩을 배웠습니다.</p>
         </div>
       </article>
       <article class="cut cut-tr growth-item">
         <div class="cut-in">
           <p class="timeline-when">고등학교 · 코딩 동아리</p>
           <h3>가위바위보 텍스트 게임</h3>
-          <p>친구들과 직접 코딩 동아리를 만들어 텍스트 게임을 제작했습니다. 구현 중 막히는 부분이 많았지만, 대화와 검색으로 원인을 좁혀가며 끝까지 해결했습니다. 이때 익힌 '모르면 함께 찾아 해결한다'는 태도를 지금도 팀 협업과 디버깅에 그대로 적용하고 있습니다.</p>
+          <p>친구들과 직접 코딩 동아리를 만들어 텍스트 게임을 제작했습니다. 구현 중 막히는 부분이 많았지만, 대화와 검색으로 원인을 좁혀가며 끝까지 해결했습니다. 지금도 막히는 곳이 생기면 팀원과 이야기하고 검색하며 원인을 좁혀 갑니다.</p>
         </div>
       </article>
       <article class="cut cut-br growth-item">
         <div class="cut-in">
           <p class="timeline-when">대학교 · Unity 동아리</p>
           <h3>위기를 정면돌파한 마감</h3>
-          <p>발표 과제 마감이 코앞인데 디자인 리소스가 부족하고 팀이 멈춘 상황이었습니다. "디자인은 내가 구해오겠다"며 먼저 해결책을 제안하고, 팀원이 막힌 부분은 직접 맡아 마감을 지켜냈습니다. 이 경험으로 위기에서 주도적으로 역할을 찾아 움직이는 법을 배웠고, 실무에서도 병목을 먼저 파악해 해결하는 자세로 이어가려 합니다.</p>
+          <p>발표 과제 마감이 코앞인데 디자인 리소스가 부족해 팀 작업이 멈췄습니다. 제가 디자인 리소스를 구해 오겠다고 먼저 제안했습니다. 팀원이 막힌 부분도 직접 맡아 마감을 지켰습니다.</p>
         </div>
       </article>
       <article class="cut cut-bl growth-item is-cert">
         <div class="cut-in">
-          <p class="timeline-when">2026 · 구글 AI 프로그램</p>
+          <p class="timeline-when">2026.05 · 구글 AI 프로그램</p>
           <h3>구글 AI 프로그램 최종 수료</h3>
-          <p>2026년 구글 AI 프로그램을 최종 수료하여 AI의 사용법을 더욱 자세히 알게 되었습니다.</p>
+          <p>2026년 5월 구글 AI 프로그램을 최종 수료했습니다. Gemini의 프롬프트 작성 방법과 이미지 생성, Canvas 기능 사용법을 배웠습니다.</p>
           <a class="btn btn-primary btn-sm" href="assets/google_ai_certificate.pdf" target="_blank" rel="noopener noreferrer">📄 수료증 보기 ↗</a>
         </div>
       </article>
@@ -334,7 +394,7 @@
           </dl>
           <div class="why">
             <p class="kicker">왜 만들었나</p>
-            <p>여러 명이 함께 즐기는 카지노 경험에 대한 수요를 바탕으로, 로블록스 멀티플레이 환경에서 동작하는 게임이 필요하다고 보고 직접 구현했습니다.</p>
+            <p>방학 특강에서 여러 명이 함께 즐기는 카지노 게임을 로블록스 멀티플레이 환경으로 직접 구현했습니다.</p>
           </div>
           <div class="why">
             <p class="kicker">할 수 있는 것</p>
@@ -400,7 +460,7 @@
       <header class="scene-head">
         <p class="kicker">GOALS</p>
         <h2 class="cut-title" id="goals-title">앞으로의 계획</h2>
-        <p class="cut-lead">1인으로 개발 중인 3D 프로젝트를 플레이 가능한 빌드로 완성해, 전투 시스템 설계와 성능 최적화 경험을 쌓겠습니다</p>
+        <p class="cut-lead">1인 3D 프로젝트 Last-Castle을 2026년 11월에 완성했습니다. 다음 목표는 실무 코드베이스에서 업데이트 콘텐츠 구현을 맡는 것입니다</p>
       </header>
 
       <div class="cut cut-tl goal-main">
@@ -414,6 +474,7 @@
           <p class="kicker">지금 가진 강점</p>
           <ul class="bullets">
             <li>게임 2개 출시 (STOVE · itch.io)</li>
+            <li>1인 3D 프로젝트 완성 (Last-Castle)</li>
             <li>데이터 분리 구조 설계 (ScriptableObject · JSON)</li>
             <li>Profiler로 실측한 최적화</li>
           </ul>
@@ -433,12 +494,12 @@
         <li class="cut cut-tl is-active goal-now">
           <div class="cut-in">
             <div class="goal-now-head">
-              <p class="step"><b>1단계</b> 3D 개인 프로젝트 완성 <span class="pill">진행 중</span></p>
-              <p class="timeline-when">졸업 전 2026.10 ~ 2027.02</p>
+              <p class="step"><b>1단계</b> 3D 개인 프로젝트 Last-Castle 완성 <span class="pill">완료</span></p>
+              <p class="timeline-when">2026.09 ~ 2026.11</p>
             </div>
             <figure class="shot goal-shot">
-              <img src="assets/project3d_battle.jpg" width="1406" height="791" alt="개발 중인 3D 프로젝트 전투 화면" loading="lazy" decoding="async">
-              <figcaption>개발 중인 실제 전투 화면</figcaption>
+              <img src="assets/project3d_battle.jpg" width="1406" height="791" alt="Last-Castle 실제 전투 화면" loading="lazy" decoding="async">
+              <figcaption>Last-Castle 실제 전투 화면</figcaption>
             </figure>
             <div class="goal-now-body">
               <div class="goal-block">
@@ -447,17 +508,18 @@
                 <p>병력 편성 · 병사 성장 · 카드 선택으로 웨이브를 버티는 구조</p>
               </div>
               <div class="goal-block">
-                <p class="goal-label">현재 구현</p>
+                <p class="goal-label">구현한 것</p>
                 <ul class="bullets">
-                  <li>병사별 전투와 스킬, 지휘관 지원 카드</li>
+                  <li>5개 병종의 스킬 24종과 지휘관 지원 카드</li>
+                  <li>적을 지정하는 집중 공격 명령</li>
                   <li>Day별 웨이브와 보스 돌진 패턴</li>
                 </ul>
               </div>
               <div class="goal-block">
-                <p class="goal-label">완성 계획과 결과물</p>
+                <p class="goal-label">결과물</p>
                 <ul class="bullets goal-plan">
-                  <li>전투 밸런스·UI 정리 <span class="goal-arrow">→</span> <b>처음부터 끝까지 플레이 가능한 빌드</b></li>
-                  <li>Profiler로 병목 측정 <span class="goal-arrow">→</span> <b>개선 전후 수치 기록</b></li>
+                  <li>Windows · WebGL 빌드 <span class="goal-arrow">·</span> <b>YouTube 플레이 영상</b></li>
+                  <li>몬스터 약 200마리 기준 성능 측정 <span class="goal-arrow">→</span> <b>체력바 206 → 6개, 이펙트 재사용</b></li>
                 </ul>
               </div>
             </div>
@@ -466,7 +528,7 @@
         <li class="cut cut-bl goal-next">
           <div class="cut-in">
             <p class="step"><b>2단계</b> 입사 1년 차</p>
-            <p class="goal-next-text">맡은 게임의 코드 구조와 데이터 흐름을 익혀, 업데이트 콘텐츠를 버그 없이 구현</p>
+            <p class="goal-next-text">맡은 게임의 코드 구조와 데이터 흐름을 익혀, 업데이트 콘텐츠 구현을 맡기</p>
           </div>
         </li>
         <li class="cut cut-br goal-next">
@@ -526,7 +588,7 @@
     <header class="sheet-hero" style="background-image: url('assets/rt_bg.jpg')">
       <p class="kicker">PROJECT 01 · 액션 로그라이크</p>
       <h2 class="sheet-title" id="rtd-title">로그타워 <span lang="en">Rogue Tower</span></h2>
-      <p class="sheet-lead">절차적으로 생성되는 던전에서 스킬과 장비를 조합해 보스까지 살아남는 로그라이크 액션</p>
+      <p class="sheet-lead">층마다 무작위로 바뀌는 던전에서 스킬과 장비를 조합해 보스까지 살아남는 로그라이크 액션</p>
       <div class="cut-actions">
         <a class="btn btn-primary" href="https://store.onstove.com/ko/games/104398" target="_blank" rel="noopener noreferrer">STOVE 스토어 ↗</a>
         <a class="btn" href="https://github.com/parkseonghee/roguetower-portfolio" target="_blank" rel="noopener noreferrer">GitHub 코드 ↗</a>
@@ -603,7 +665,7 @@
     <section class="cut cut-bl sheet-block">
       <div class="cut-in">
         <p class="step"><b>CUT 03</b> 데이터 설계 &amp; 최적화</p>
-        <p class="block-lead">함께 일하는 기획자와, 무거운 전투 구간을 위해 만든 구조</p>
+        <p class="block-lead">밸런스 수치는 JSON으로 빼고, 탄막이 몰리는 구간에는 오브젝트 풀링을 적용했습니다</p>
         <div class="split split-even">
           <div>
             <p class="mini-title">JSON 데이터 분리</p>
@@ -615,7 +677,7 @@
           </div>
           <div>
             <p class="mini-title">오브젝트 풀링</p>
-            <p class="body">보스 탄막처럼 부하가 큰 구간에서 생성·파괴 비용을 줄여 프레임 저하를 막았습니다.</p>
+            <p class="body">보스 탄막처럼 탄환이 한꺼번에 많이 생기는 구간의 생성·파괴 비용을 줄이려고 적용했습니다.</p>
             <figure class="shot">
               <img src="assets/rt_pool.png" alt="PoolManager.cs: 오브젝트 풀링 코드" loading="lazy">
               <figcaption>PoolManager.cs</figcaption>
@@ -631,8 +693,8 @@
         <p class="block-lead">Unity Profiler로 직접 측정 · 최대 스택 나선 탄막 패턴 기준</p>
         <div class="split">
           <ul class="stats">
-            <li><b>166<small>개</small></b><span>동시 활성 탄막 — 실측 피크, 대량 탄막에도 안정 유지</span></li>
-            <li><b>2.9<small>ms →</small> 4.7<small>ms</small></b><span>GPU 프레임 타임 · 평상시 → 최대 부하 (+62%)</span></li>
+            <li><b>166<small>개</small></b><span>동시 활성 탄막 — 실측 피크</span></li>
+            <li><b>4.7<small>ms</small></b><span>최대 부하 GPU 프레임 타임 · 평상시 2.9ms, 60fps 기준 16.6ms의 약 28%</span></li>
             <li><b>40<small> →</small> 228</b><span>오브젝트 풀 크기 · 사전 생성 후 동적 확장 (Instantiate 188회)</span></li>
           </ul>
           <figure class="shot">
@@ -774,7 +836,7 @@
             <div><dt>문제</dt><dd>게임 진행 로직과 화면 표시(UI) 코드가 GameDirector 한 클래스에 몰려, 인스펙터에서 값을 찾고 수정하기가 점점 어려워짐.</dd></div>
             <div><dt>원인</dt><dd>게임 규칙 처리와 칩·머니바·승패 표시 같은 UI 갱신이 한 클래스에 섞여 책임이 과도하게 집중됨. 하드코딩된 값도 관리가 힘들어짐.</dd></div>
             <div><dt>해결</dt><dd>화면 표시 코드를 역할별로 4개 클래스(Presenter 1개 · View 3개)로 분리하고, 하드코딩을 걷어냄.</dd></div>
-            <div><dt>결과</dt><dd>기능별 위치가 명확해져 값 수정과 디버깅이 쉬워짐. '동작하는 코드'와 '유지보수되는 코드'의 차이를 체감.</dd></div>
+            <div><dt>결과</dt><dd>기능별 위치가 명확해져 값 수정과 디버깅이 쉬워짐. '동작하는 코드'와 '유지보수하기 쉬운 코드'가 다르다는 것을 알게 됨.</dd></div>
           </dl>
           <div class="refactor">
             <p class="refactor-label">Before</p>
@@ -794,7 +856,164 @@
 
     <footer class="sheet-foot">
       <button class="btn" type="button" data-close-detail>← 필름으로 돌아가기</button>
-      <button class="btn btn-primary" type="button" data-switch-detail="roguetower-detail">← 이전 프로젝트: 로그타워</button>
+      <button class="btn" type="button" data-switch-detail="roguetower-detail">← 이전 프로젝트: 로그타워</button>
+      <button class="btn btn-primary" type="button" data-switch-detail="army3d-detail">다음 프로젝트: Last-Castle →</button>
+    </footer>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="army3d-detail" aria-labelledby="p3dd-title">
+  <button class="sheet-close" type="button" data-close-detail aria-label="닫기">✕ <span>CLOSE</span></button>
+  <div class="sheet-in">
+    <header class="sheet-hero" style="background-image: url('assets/p3d_bg.jpg')">
+      <p class="kicker">PROJECT 03 · 3D 개인 프로젝트</p>
+      <h2 class="sheet-title" id="p3dd-title">Last-Castle</h2>
+      <p class="sheet-lead">마을에서 병사를 모집해 편성하고, 전장에서 지휘관과 함께 몰려오는 적을 버티는 3D 뱀서라이크. Unity 6 / C#, 1인 개발.</p>
+      <div class="cut-actions">
+        <a class="btn btn-primary" href="https://www.youtube.com/watch?v=7hMayWKB5HQ" target="_blank" rel="noopener noreferrer">플레이 영상 ↗</a>
+        <a class="btn" href="https://github.com/parkseonghee/3D-Single-Project" target="_blank" rel="noopener noreferrer">GitHub 코드 ↗</a>
+      </div>
+    </header>
+
+    <section class="cut cut-tl sheet-block">
+      <div class="cut-in">
+        <p class="step"><b>CUT 01</b> 게임 화면</p>
+        <p class="block-lead">마을에서 건물을 짓고 병력을 모은 뒤, 전장에서 레벨업 카드로 병사마다 스킬을 고릅니다.</p>
+        <div class="grid-feature">
+          <figure class="shot"><img src="assets/p3d_village.jpg" alt="마을 화면: 성과 건물, 벼 채취와 건설 버튼" loading="lazy"><figcaption>마을 · 건설과 자원</figcaption></figure>
+          <figure class="shot"><img src="assets/project3d_battle.jpg" alt="전투 화면: 지휘관 주변 병력과 하단 초상화 HUD" loading="lazy"><figcaption>전장 · 병력 자동 전투</figcaption></figure>
+          <figure class="shot"><img src="assets/p3d_levelup.jpg" alt="레벨업 화면: 전투 깃발, 회전 베기, 낙하 창 스킬 카드 3장" loading="lazy"><figcaption>레벨업 · 스킬 카드 선택</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cut cut-tr sheet-block">
+      <div class="cut-in">
+        <p class="step"><b>CUT 02</b> 집중 공격 명령</p>
+        <p class="block-lead">플레이어는 지휘관만 움직이고, 병력은 <strong>적 하나를 찍는 명령</strong>으로 지휘합니다.</p>
+        <ol class="flow flow-row">
+          <li><strong>우클릭으로 적 지정</strong><span>화면에서 누른 적을 집중 대상으로 정하고 주변에 원을 그림</span></li>
+          <li><strong>근접 병력 집결</strong><span>원 안의 자리로 모여 그 적부터 공격</span></li>
+          <li><strong>원거리 · 기마병</strong><span>원거리는 제자리에서 그 적을 쏘고, 기마병은 원 둘레에서 요격</span></li>
+          <li><strong>좌클릭으로 해제</strong><span>다시 각자 가까운 적을 공격</span></li>
+        </ol>
+        <div class="split">
+          <div>
+            <p class="mini-title">구현에서 신경 쓴 점</p>
+            <ul class="bullets">
+              <li>대상 주변의 다른 적을 고를 때는 한 적에 2명까지 먼저 나눠 붙음 (보스는 예외)</li>
+              <li>원은 대상을 따라 움직이고, 대상이 죽으면 원 안의 다른 적을 고름</li>
+              <li>명령을 바꿀 때마다 세대 번호를 올려, 이전 명령의 공격이 섞이지 않게 함</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img src="assets/p3d_focus.png" alt="CombatController.FocusCommand.cs: 집중 명령 중 병종마다 다른 공격 대상을 고르는 SelectEnemyForUnit 코드" loading="lazy">
+            <figcaption>FocusCommand.cs — 병종마다 다른 대상 선택</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cut cut-bl sheet-block">
+      <div class="cut-in">
+        <p class="step"><b>CUT 03</b> 스킬 24종 — 전투 코드 나누기</p>
+        <p class="block-lead"><strong>CombatController를 partial 클래스로 나눠</strong>, 스킬 하나를 파일 하나에서 만들고 고칩니다.</p>
+        <div class="split">
+          <div class="refactor">
+            <p class="refactor-label">CombatController — 전투 공통 처리 (이동 · 공격 · 피격)</p>
+            <div class="class-grid">
+              <p class="class-box class-presenter"><b>.Spawning</b><small>몬스터 생성 · 웨이브</small></p>
+              <p class="class-box class-presenter"><b>.FocusCommand</b><small>집중 공격 명령</small></p>
+              <p class="class-box class-presenter"><b>.EffectPool</b><small>이펙트 재사용</small></p>
+              <p class="class-box"><b>.ChainLightning</b><small>마법사 · 연쇄 번개</small></p>
+              <p class="class-box"><b>.MagicTrap</b><small>마법사 · 함정 · 메테오</small></p>
+              <p class="class-box"><b>.TeamShield</b><small>방패병 · 팀 실드</small></p>
+              <p class="class-box"><b>.ChainCharge</b><small>기마병 · 연쇄 돌격</small></p>
+              <p class="class-box"><b>.FlameHooves</b><small>기마병 · 화염 발굽</small></p>
+            </div>
+            <p class="refactor-foot">공통 처리 1개 + 기능 · 스킬별 파일 16개 (일부만 표시)</p>
+          </div>
+          <figure class="shot">
+            <img src="assets/p3d_diablo.jpg" alt="스킬 이펙트 화면: 지휘관 주변 마법진과 메테오, 화염 이펙트" loading="lazy">
+            <figcaption>스킬 이펙트 화면</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cut cut-br sheet-block">
+      <div class="cut-in">
+        <p class="step"><b>CUT 04</b> 성능 측정과 최적화</p>
+        <p class="block-lead">몬스터 150~200마리를 띄우고 항목을 하나씩 끄며 비용을 쟀습니다. 전투 스크립트는 약 0.5ms에 프레임당 메모리 할당 0이라, 그리기 쪽을 줄였습니다. 화면 밖 몬스터는 애니메이션 뼈대 갱신을 건너뜁니다.</p>
+        <div class="split">
+          <div>
+            <ul class="stats">
+              <li><b>206<small> →</small> 6</b><span>활성 체력바 수 · 일반 몬스터는 다친 뒤에만 표시</span></li>
+              <li><b>144<small>회 →</small> 74<small>개</small></b><span>10초 피격 144회에 새로 만든 이펙트 · 피 · 투사체 · 폭발을 재사용</span></li>
+              <li><b>3.6<small>ms</small></b><span>측정한 항목 중 가장 큰 몬스터 그리기 비용 · 다음 개선 대상</span></li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img src="assets/p3d_effectpool.png" alt="CombatController.EffectPool.cs: 이펙트를 풀에서 꺼내 처음 상태로 되돌리는 SpawnEffect와 풀로 돌려놓는 ReleaseEffect 코드" loading="lazy">
+            <figcaption>EffectPool.cs — 꺼낼 때 크기 · 파티클 · 궤적 초기화</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cut cut-tl sheet-block">
+      <div class="cut-in">
+        <p class="step"><b>CUT 05</b> 병력 HUD — 초상화 캐시</p>
+        <p class="block-lead">하단 HUD에 병사마다 초상화 · 레벨 · HP를 보여 주되, <strong>실시간 카메라 없이</strong> 유닛 종류마다 한 번만 렌더링해 재사용합니다.</p>
+        <div class="split">
+          <div>
+            <ul class="bullets">
+              <li>처음 요청할 때 숨은 무대에서 한 번 찍고, 사망용 흑백 이미지도 그때 함께 만듦</li>
+              <li>기마병은 말이 아니라 탑승자 머리를 기준으로 구도를 잡음</li>
+              <li>HP가 바뀔 때만 이벤트(<code>OnHpChanged</code>)로 HUD를 갱신</li>
+              <li>클릭이나 숫자 키 1~9로 병사를 골라 경험치 병을 바로 투자</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img src="assets/p3d_portrait.png" alt="UnitPortraitCache.cs: 캐시에 있으면 바로 돌려주고, 없으면 머리 기준으로 구도를 잡아 한 번 렌더링해 저장하는 코드" loading="lazy">
+            <figcaption>UnitPortraitCache.cs — 한 번 찍고 캐시에 저장</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cut cut-tr sheet-block">
+      <div class="cut-in">
+        <p class="step"><b>CUT 06</b> 장비 보급 — 뽑기 시스템</p>
+        <p class="block-lead">전투에서 모은 인장으로 마을 보급소에서 장비를 뽑고, 얻은 장비는 3D 모델로 돌려 보며 출전 전에 장착합니다.</p>
+        <figure class="shot">
+          <img src="assets/p3d_supply.jpg" alt="왕국 보급소 화면: S급 장비 프로스트바이트 단검을 3D 모델로 보여 주고, 9회 이내 A급 이상 보장과 89회 이내 S급 보장 횟수를 표시" loading="lazy">
+          <figcaption>왕국 보급소 — S급 장비 3D 관찰 화면</figcaption>
+        </figure>
+        <div class="split split-even">
+          <div>
+            <p class="mini-title">확률과 보장</p>
+            <ul class="bullets">
+              <li>기본 확률 S 0.6% · A 9.4% · B 30% · C 60%, 등급 안에서는 균등</li>
+              <li>10회 안에 A급 이상, 90회 안에 S급을 보장하고 남은 횟수를 화면에 표시</li>
+              <li>몬스터 처치 시 3% 확률로 인장이 떨어지고, 가까이 가면 끌려와 획득</li>
+            </ul>
+          </div>
+          <div>
+            <p class="mini-title">연출과 저장</p>
+            <ul class="bullets">
+              <li>결과를 먼저 확정한 뒤 성문이 열리고 폭죽이 터지는 연출을 재생, ESC로 건너뛰어도 결과는 같음</li>
+              <li>같은 장비를 또 얻으면 돌파 1단계마다 능력 +25%, 최대 5돌파</li>
+              <li>인장 · 보유 수량 · 장착 장비 · 보장 횟수를 저장 슬롯에 함께 기록</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="sheet-foot">
+      <button class="btn" type="button" data-close-detail>← 필름으로 돌아가기</button>
+      <button class="btn btn-primary" type="button" data-switch-detail="zoojack-detail">← 이전 프로젝트: ZooJack</button>
     </footer>
   </div>
 </dialog>

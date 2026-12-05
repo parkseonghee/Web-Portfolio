@@ -231,7 +231,7 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
 }
 /* 터치 기기(hover 없음)에서는 "탭해서 자세히 보기" */
 .hint-tap { display: none; }
-@media (hover: none) {
+@media screen and (hover: none) {
   .hint-click { display: none; }
   .hint-tap { display: inline; }
 }
@@ -485,7 +485,7 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
 @media (min-width: 769px) and (max-height: 900px) {
   .timeline .goal-now .cut-in { grid-template-columns: minmax(0, .6fr) minmax(0, 1fr); }
 }
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
   .timeline, .timeline .goal-now .cut-in { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -551,6 +551,9 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
 .split-even { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .stack { display: grid; gap: 12px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+/* 큰 사진 1장 + 아래 2장: 인게임 사진을 크게 보여 줄 때 */
+.grid-feature { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.grid-feature > :first-child { grid-column: 1 / -1; }
 .shot-good { border-color: var(--accent); }
 .flow { display: grid; gap: 8px; counter-reset: flow; }
 .flow li { counter-increment: flow; display: grid; grid-template-columns: 30px minmax(0, 1fr); column-gap: 10px; font-size: var(--fs-body); }
@@ -671,7 +674,7 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
 /* 대여점 장르 스티커 (그룹 색) */
 .vhs-band { position: absolute; right: 6px; top: 17%; bottom: 17%; width: 5px; background: var(--band); }
 /* 테이프가 좁아지는 화면: 번호 위 / 이름 아래 한 줄 */
-@media (max-width: 1400px) {
+@media screen and (max-width: 1400px) {
   .vhs-label { flex-direction: column; align-items: flex-start; justify-content: center; gap: 1px; }
   .vhs-num { padding: 0 3px; }
   .vhs-name { display: block; max-width: 100%; white-space: nowrap; text-overflow: ellipsis; }
@@ -769,22 +772,22 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
 /* =========================================================
    화면 높이 단계: 낮은 화면에서 테이프 · 사진 · 여백을 같이 줄임
    ========================================================= */
-@media (max-height: 800px) {
+@media screen and (max-height: 800px) {
   :root { --tape-fs: 11px; --hole-gap: 24px; --hole-h: 9px; --hole-inset: 6px; }
   .scene-label, .scene-count, .index-btn { font-size: 11px; padding: 0 10px; }
 }
-@media (max-height: 800px) and (min-width: 768px) {
+@media screen and (max-height: 800px) and (min-width: 768px) {
   .profile { --photo-w: clamp(110px, min(11vw, 22svh), 180px); padding-block: 4px; }
   .info { gap: 3px; }
   .info dd, .profile-info dd { line-height: 1.5; }
   .cut-media { min-height: clamp(140px, 26svh, 240px); }
   .growth-item p:not(.timeline-when) { line-height: 1.55; }
 }
-@media (max-height: 680px) {
+@media screen and (max-height: 680px) {
   :root { --tape-fs: 10px; --hole-gap: 20px; --hole-h: 7.5px; --hole-inset: 5px; --space: clamp(5px, 1.4svh, 10px); }
   .scene-label, .scene-count, .index-btn { font-size: 10px; padding: 0 8px; letter-spacing: .08em; }
 }
-@media (max-height: 680px) and (min-width: 768px) {
+@media screen and (max-height: 680px) and (min-width: 768px) {
   .profile { --photo-w: clamp(96px, min(10vw, 20svh), 130px); }
   .profile-name span { margin-top: 4px; }
   .strength-icon { font-size: 18px; }
@@ -797,13 +800,13 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
    화면 폭 단계
    ========================================================= */
 /* 1024~1365: 작은 노트북 · 태블릿 가로 — 목차 테이프 축소 */
-@media (max-width: 1365px) {
+@media screen and (max-width: 1365px) {
   .tape-index { --vhs-w: clamp(92px, calc(14.6vw - 50px), 150px); --vhs-pull: 20px; }
   .vhs-label { left: 26%; padding-right: 11px; }
 }
 
 /* 1023 이하: 목차 테이프 숨기고 INDEX 버튼 + 아래 위치 표시 */
-@media (max-width: 1023px) {
+@media screen and (max-width: 1023px) {
   :root { --page-w: 90vw; }
   .tape-index { display: none; }
   .index-btn {
@@ -832,7 +835,7 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
 }
 
 /* ---------- 767 이하 모바일: 패널 86vw - 16px(옆 페이지가 보이게), 컷은 세로 1열, 휠 변환 없이 스와이프만 ---------- */
-@media (max-width: 767px) {
+@media screen and (max-width: 767px) {
   :root {
     --tape-h: clamp(36px, 5.5svh, 48px); --tape-fs: 10px;
     --hole-gap: 20px; --hole-h: 7.5px; --hole-inset: 5px;
@@ -877,7 +880,7 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
   .sheet-close { margin: 10px 10px -50px 0; padding: 8px 10px; top: 10px; }
   .sheet-hero { min-height: 220px; padding: 64px 18px 22px; }
   .sheet-block .cut-in { padding: 20px 16px 26px; }
-  .split, .split-even, .flow-row, .grid-3 { grid-template-columns: minmax(0, 1fr); }
+  .split, .split-even, .flow-row, .grid-3, .grid-feature { grid-template-columns: minmax(0, 1fr); }
   .class-grid { grid-template-columns: minmax(0, 1fr); }
 
   .scene-label, .scene-count, .index-btn { font-size: 10px; padding: 0 8px; letter-spacing: .08em; }
@@ -960,7 +963,7 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
   .more summary { padding: 12px 0; border-bottom: 0; text-decoration: underline; text-underline-offset: 4px; }
 }
 /* 높이가 낮은 모바일(360×740 등): 프로필이 스크롤 없이 한 화면에 들어오게 사진 · 여백 축소 */
-@media (max-width: 767px) and (max-height: 800px) {
+@media screen and (max-width: 767px) and (max-height: 800px) {
   .profile { padding: 2px 4px 4px; }
   .profile-photo { width: clamp(64px, 19vw, 76px); margin-bottom: 10px; }
   .profile-kicker { margin-bottom: 6px; }
@@ -1002,7 +1005,9 @@ code { font-family: var(--mono); font-size: .9em; color: var(--accent); }
   #roguetower-detail { order: 2; }
   .page[data-scene="zoojack"] { order: 3; }
   #zoojack-detail { order: 4; }
-  .page[data-scene="zoojack"] ~ .page { order: 5; }
+  .page[data-scene="army3d"] { order: 5; }
+  #army3d-detail { order: 6; }
+  .page[data-scene="army3d"] ~ .page { order: 7; }
   .page::before, .page::after { display: none; }
   .page-in { overflow: hidden; }
   .page-in > * { zoom: 1 !important; }
